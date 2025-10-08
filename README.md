@@ -140,4 +140,6 @@ This project demonstrates the power of **modern LLMs** to automate complex tasks
 
 **Abhi Ghudaiya**
 
+B.Tech CSE (Artificial Intelligence Specialization)
+
 
