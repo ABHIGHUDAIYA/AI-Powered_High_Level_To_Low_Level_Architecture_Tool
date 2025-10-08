@@ -1,0 +1,5 @@
+# File: requirement.txt
+We need to build a simple web application where users can create an account, log in, and manage a 
+personal wish list of products. Users should be able to add items to their list by providing a product 
+name and a URL. They should also be able to view their list and remove items they no longer want. 
+The platform must be secure and user-friendly.
